@@ -1,0 +1,3 @@
+frontend/.gitkeep
+backend/.gitkeep
+iot-simulator/.gitkeep
